@@ -4,7 +4,7 @@
 
 Créez une identité de travail réutilisable dans chaque conversation du projet.
 
-**À préparer** — Vos coordonnées professionnelles, modèles et outils. Deux comptes distincts pour un binôme.
+**À préparer** — Vos coordonnées professionnelles, modèles et outils.
 
 ## Démarrage
 
@@ -28,9 +28,9 @@ Si le lien ne s’ouvre pas dans ChatGPT, copiez le contenu du [guide d’instal
 
 ## Exemple fictif
 
-Camille travaille en duo à Tours et vouvoie ses clients. Son associé traite les visites. Aucun logo fourni.
+Camille travaille à Tours et vouvoie ses clients. Aucun logo fourni.
 
-**Ce que vous devez obtenir** — Le profil mentionne Tours, le vouvoiement et le responsable des visites. Le logo reste à compléter. Aucun accès supposé.
+**Ce que vous devez obtenir** — Le profil mentionne Tours et le vouvoiement. Le logo reste à compléter. Aucun accès supposé.
 
 Ensuite, essayez « Relis mon profil et résume mes préférences »
 
