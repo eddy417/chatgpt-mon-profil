@@ -49,4 +49,4 @@ Choisissez un outil, puis copiez le message de sa page dans une nouvelle convers
 7. [Prospection terrain](https://github.com/eddy417/chatgpt-prospection-terrain)
 8. [Animation Propertips](https://github.com/eddy417/chatgpt-propertips)
 9. [LinkedIn et Google Business Profile](https://github.com/eddy417/chatgpt-reseaux-sociaux)
-10. [Anniversaires et vœux](https://github.com/eddy417/chatgpt-anniversaires-voeux)
+10. [Anniversaires et vœux](anniversaires-voeux/README.md)
