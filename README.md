@@ -35,3 +35,18 @@ Camille travaille à Tours et vouvoie ses clients. Aucun logo fourni.
 Ensuite, essayez « Relis mon profil et résume mes préférences »
 
 Ce dépôt fournit des instructions à personnaliser. Il n’active aucun accès ni envoi à lui seul. [Projets ChatGPT](https://help.openai.com/en/articles/10169521) · [Tâches planifiées](https://help.openai.com/en/articles/10291617)
+
+## Bibliothèque des automatisations
+
+Choisissez un outil, puis copiez le message de sa page dans une nouvelle conversation du projet.
+
+1. [Bilan du matin](https://github.com/eddy417/chatgpt-bilan-du-matin)
+2. [Confirmation de visite](https://github.com/eddy417/chatgpt-confirmation-visite)
+3. [Avis Google après visite](https://github.com/eddy417/chatgpt-demande-avis)
+4. [Nouveau mandat](https://github.com/eddy417/chatgpt-nouveau-mandat)
+5. [Baisse de prix](https://github.com/eddy417/chatgpt-baisse-de-prix)
+6. [Suivi mensuel des acquéreurs](https://github.com/eddy417/chatgpt-suivi-acquereurs)
+7. [Prospection terrain](https://github.com/eddy417/chatgpt-prospection-terrain)
+8. [Animation Propertips](https://github.com/eddy417/chatgpt-propertips)
+9. [LinkedIn et Google Business Profile](https://github.com/eddy417/chatgpt-reseaux-sociaux)
+10. [Anniversaires et vœux](https://github.com/eddy417/chatgpt-anniversaires-voeux)
