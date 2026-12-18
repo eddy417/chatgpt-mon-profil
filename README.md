@@ -50,3 +50,6 @@ Choisissez un outil, puis copiez le message de sa page dans une nouvelle convers
 8. [Animation Propertips](https://github.com/eddy417/chatgpt-propertips)
 9. [LinkedIn et Google Business Profile](https://github.com/eddy417/chatgpt-reseaux-sociaux)
 10. [Anniversaires et vœux](anniversaires-voeux/README.md)
+11. [Suivi des transactions](suivi-transactions/README.md)
+12. [Rapprochement immobilier inter-agences](rapprochement-immobilier/README.md)
+13. [Créer mon automatisation](creer-mon-automatisation/README.md)
